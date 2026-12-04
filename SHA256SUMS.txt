@@ -1,2 +1,3 @@
 5bb364249e4c43ef5f6e4a784ef03459aecf9cb4175f914030bb8e39ec45b8d8 *ExactDesk-Windows.exe
+7af09b11d4d2a90e51da04e7e5e07d217f218f27a0e3569a3b8c2207b2c236b3 *ExactDesk-Android.apk
 564d353008288d0bfe5b1f2d0b2bfb93e907321818591e1a1742c1fb9291b3ce *ExactDesk-codigo-fonte.zip
